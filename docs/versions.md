@@ -95,6 +95,8 @@ vitest versions are incompatible (see vitest 5 below).
   `.storybook/preview.jsx` use `import { mswLoader } from "msw-storybook-addon/csf3"` and
   `loaders: [mswLoader()]`, and drop the `initialize()` call. `npm run build-storybook`
   fails without this; unit tests do not catch it.
+  (Since then, `mswLoader` gets a function that starts the worker from a relative address, so
+  that the Storybook also works in a subfolder on GitHub Pages; see `preview.jsx`.)
 * **Storybook 10**: no other change was needed (`.storybook/main.js` is already ESM because
   `package.json` has `"type": "module"`, and `tsconfig` already uses
   `moduleResolution: "bundler"`). The `docs.autodocs` option in `main.js` was removed in
