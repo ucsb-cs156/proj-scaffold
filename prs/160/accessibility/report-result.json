@@ -1,0 +1,6 @@
+---
+report_result: passed
+report_written: true
+report_score: 84
+---
+{"result": "passed", "report_written": true, "score": 84, "commit": "741aae96abffe1c792e42d46c4f1906c126e1f6a", "run": "https://github.com/ucsb-cs156/proj-scaffold/actions/runs/48916185263"}
