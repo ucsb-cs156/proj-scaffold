@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{n as t,t as n}from"./QuestionSearch-DYhCh77F.js";var r,i,a,o;function s(){return(s=e((()=>{t(),r={title:`components/Scaffold/QuestionSearch`,component:n,tags:[`autodocs`],args:{questions:[{id:`1`,assessment_id:`a1`,pl_question_uuid:`u1`,title:`Loops 101`,pl_assessment_question_id:`501`},{id:`2`,assessment_id:`a1`,pl_question_uuid:`u2`,title:`Recursion basics`,pl_assessment_question_id:`502`},{id:`3`,assessment_id:`a1`,pl_question_uuid:`u3`,title:`Scaffold graph fundamentals`,pl_assessment_question_id:`503`}],selectedQuestionId:``,onSelect:()=>{},disabled:!1}},i={},a={args:{disabled:!0}},o=[`Default`,`Disabled`],i.parameters={...i.parameters,docs:{...i.parameters?.docs,source:{originalSource:`{}`,...i.parameters?.docs?.source}}},a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:`{
+  args: {
+    disabled: true
+  }
+}`,...a.parameters?.docs?.source}}}})))()}s();export{i as Default,a as Disabled,o as __namedExportsOrder,r as default};

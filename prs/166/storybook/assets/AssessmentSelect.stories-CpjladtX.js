@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{n as t,t as n}from"./AssessmentSelect-sF8IqCTK.js";var r,i,a,o;function s(){return(s=e((()=>{t(),r={title:`components/Scaffold/AssessmentSelect`,component:n,tags:[`autodocs`],args:{assessments:[{id:`1`,pl_assessment_id:`pl1`,name:`Homework 1`,pl_assessment_set_abbreviation:`HW`,pl_assessment_number:`1`,pl_assessment_set_color:`#3B82F6`},{id:`2`,pl_assessment_id:`pl2`,name:`Homework 2`,pl_assessment_set_abbreviation:`HW`,pl_assessment_number:`2`,pl_assessment_set_color:`#3B82F6`},{id:`3`,pl_assessment_id:`pl3`,name:`Scaffold Final`,pl_assessment_set_abbreviation:`E`,pl_assessment_number:`1`,pl_assessment_set_color:`#EF4444`}],selectedAssessmentId:``,onSelect:()=>{}}},i={},a={args:{selectedAssessmentId:`2`}},o=[`Default`,`Selected`],i.parameters={...i.parameters,docs:{...i.parameters?.docs,source:{originalSource:`{}`,...i.parameters?.docs?.source}}},a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:`{
+  args: {
+    selectedAssessmentId: "2"
+  }
+}`,...a.parameters?.docs?.source}}}})))()}s();export{i as Default,a as Selected,o as __namedExportsOrder,r as default};
