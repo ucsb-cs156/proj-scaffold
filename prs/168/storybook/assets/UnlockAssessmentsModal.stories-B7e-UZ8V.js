@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{c as t,s as n}from"./cookieStore-COJBJ18J.js";import{n as r,t as i}from"./http-D5NmnvVT.js";import{n as a,t as o}from"./UnlockAssessmentsModal-BpSnhMwL.js";var s,c,l,u,d;function f(){return(f=e((()=>{r(),t(),a(),s=[{id:`1`,name:`HW1`,locked:!0},{id:`2`,name:`HW2`,locked:!1},{id:`3`,name:`Scaffold Final`,locked:!0}],c={title:`components/Scaffold/UnlockAssessmentsModal`,component:o,tags:[`autodocs`],args:{show:!0,onHide:()=>{},courseId:1},parameters:{msw:[i.get(`/api/assessments/all`,()=>n.json(s)),i.put(`/api/assessments/lock`,()=>n.json(s[0]))]}},l={},u={parameters:{msw:[i.get(`/api/assessments/all`,()=>n.json([]))]}},d=[`Default`,`NoAssessments`],l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{}`,...l.parameters?.docs?.source}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  parameters: {
+    msw: [http.get("/api/assessments/all", () => HttpResponse.json([]))]
+  }
+}`,...u.parameters?.docs?.source}}}})))()}f();export{l as Default,u as NoAssessments,d as __namedExportsOrder,c as default};
