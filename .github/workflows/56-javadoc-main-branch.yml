@@ -16,6 +16,6 @@ permissions:
 
 jobs:
   call-javadoc-main:
-    uses: ucsb-cs156/workflows/.github/workflows/56-javadoc-main-branch.yml@main
+    uses: ucsb-cs156/workflows/.github/workflows/56-javadoc-main-branch.yml@pc-50-publisher-backend
     secrets:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
