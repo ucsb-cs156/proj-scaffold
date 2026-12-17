@@ -24,7 +24,10 @@ permissions:
 
 jobs:
   call-workflow-passing-data:
-    uses: ucsb-cs156/workflows/.github/workflows/01-gh-pages-pr-table.yml@main
+    uses: ucsb-cs156/workflows/.github/workflows/01-gh-pages-pr-table.yml@pc-50-publisher-site
+    with: # only for this trial: one folder, of a pull request closed 5 days ago
+      PRUNE_GRACE_DAYS: 5
+      PRUNE_MAX: 1
     secrets: 
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }} 
 
