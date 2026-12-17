@@ -26,4 +26,4 @@ permissions:
 
 jobs:
   storybook-main:
-    uses: ucsb-cs156/workflows/.github/workflows/52-storybook-main-branch.yml@main
+    uses: ucsb-cs156/workflows/.github/workflows/52-storybook-main-branch.yml@pc-50-publisher-frontend

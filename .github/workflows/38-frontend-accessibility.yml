@@ -34,4 +34,4 @@ permissions:
 
 jobs:
   call-frontend-accessibility:
-    uses: ucsb-cs156/workflows/.github/workflows/38-frontend-accessibility.yml@main
+    uses: ucsb-cs156/workflows/.github/workflows/38-frontend-accessibility.yml@pc-50-publisher-frontend

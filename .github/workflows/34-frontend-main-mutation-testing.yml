@@ -11,6 +11,6 @@ on:
 
 jobs:
   call-frontend-main-mutation-testing:
-    uses: ucsb-cs156/workflows/.github/workflows/34-frontend-main-mutation-testing.yml@main
+    uses: ucsb-cs156/workflows/.github/workflows/34-frontend-main-mutation-testing.yml@pc-50-publisher-frontend
     secrets:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

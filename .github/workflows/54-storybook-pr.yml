@@ -30,4 +30,4 @@ permissions:
 
 jobs:
   storybook-pr:
-    uses: ucsb-cs156/workflows/.github/workflows/54-storybook-pr.yml@main
+    uses: ucsb-cs156/workflows/.github/workflows/54-storybook-pr.yml@pc-50-publisher-frontend

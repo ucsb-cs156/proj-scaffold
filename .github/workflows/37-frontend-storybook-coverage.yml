@@ -33,4 +33,4 @@ permissions:
 
 jobs:
   call-frontend-storybook-coverage:
-    uses: ucsb-cs156/workflows/.github/workflows/37-frontend-storybook-coverage.yml@main
+    uses: ucsb-cs156/workflows/.github/workflows/37-frontend-storybook-coverage.yml@pc-50-publisher-frontend
