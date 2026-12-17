@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{t}from"./react-Q1GcV6wX.js";import{t as n}from"./jsx-runtime-DeHZSEgm.js";import{i as r,n as i,r as a,t as o}from"./courseStaffFixtures-DcLOObSz.js";var s,c,l,u,d,f;function p(){return(p=e((()=>{t(),r(),i(),s=n(),c={title:`components/CourseStaff/CourseStaffForm`,component:a},l=e=>(0,s.jsx)(a,{...e}),u=l.bind({}),u.args={buttonLabel:`Create`,submitAction:e=>{console.log(`Submit was clicked with data: `,e),window.alert(`Submit was clicked with data: `+JSON.stringify(e))}},d=l.bind({}),d.args={initialContents:o.oneStaff[0],buttonLabel:`Update`,submitAction:e=>{console.log(`Submit was clicked with data: `,e),window.alert(`Submit was clicked with data: `+JSON.stringify(e))}},f=[`Create`,`Update`],u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`args => {
+  return <CourseStaffForm {...args} />;
+}`,...u.parameters?.docs?.source}}},d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`args => {
+  return <CourseStaffForm {...args} />;
+}`,...d.parameters?.docs?.source}}}})))()}p();export{u as Create,d as Update,f as __namedExportsOrder,c as default};
